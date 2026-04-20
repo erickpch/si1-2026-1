@@ -1,0 +1,4 @@
+php artisan make:model Nombre -mcr // nombre inicia en mayuscula y en singular
+
+php artisan migrate:fresh //recrear la base de datos
+php artisan migrate // creear nuevas tablas
